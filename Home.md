@@ -1,2 +1,4 @@
 Welcome to the Amrutha317.github.io wiki!
-![PP_Amrutha](https://user-images.githubusercontent.com/84720881/222953679-b0285e50-177b-44f5-9fe5-ba61372ef19c.JPG)
+![IMG_20200918_233314_088](https://user-images.githubusercontent.com/84720881/223355697-e3897f7c-4894-41e6-b2f9-d23f86055e0c.jpg)
+
+
